@@ -1,0 +1,13 @@
+# Datos y arte del juego original (copyright NIKITA Ltd. & IFTECH Software AB, 1996).
+# Se obtienen de tu propia copia con: python3 tools/obtener_datos.py <juego>
+data/*
+!data/LEEME.md
+res/*.ico
+extraido/
+
+# Archivos generados
+build/
+15x15
+15x15.exe
+*.o
+__pycache__/

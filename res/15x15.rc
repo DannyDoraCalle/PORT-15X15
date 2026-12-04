@@ -1,0 +1,19 @@
+1 ICON "15x15.ico"
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "FileDescription", "15 x 15 - port Win/Linux del juego DOS de NIKITA Ltd. (1996)"
+      VALUE "ProductName", "15 x 15"
+      VALUE "FileVersion", "1.0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
